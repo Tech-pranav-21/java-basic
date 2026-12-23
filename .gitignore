@@ -1,11 +1,31 @@
 # IntelliJ IDEA
 .idea/
-
-# Compiled files
-out/
-
-# Java class files
-*.class
-
-#IntelliJ module files
 *.iml
+
+# VS Code
+.vscode/
+
+# Compiled & build outputs
+out/
+target/
+build/
+
+# Java class & archive files
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs & crash reports
+*.log
+hs_err_pid*
+
+# OS temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE temporary files
+*.swp
+*.swo
+*~
