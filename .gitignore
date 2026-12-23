@@ -29,3 +29,15 @@ desktop.ini
 *.swp
 *.swo
 *~
+
+# Incomplete learning folders
+/04-Patterns/
+/05-Methods/
+/06-Arrays/
+/07-Strings/
+/08-OOP/
+/09-Collections/
+/10-Exception-Handling/
+/11-File-Handling/
+/12-Java-Advanced/
+/14-Notes-and-Resources/
